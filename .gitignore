@@ -1,0 +1,33 @@
+# Binaries
+Binaries/
+Build/
+DerivedDataCache/
+Intermediate/
+Saved/
+.vscode/
+.vs/
+*.VC.db
+*.VC.opendb
+
+# User-specific
+*.sln
+*.suo
+*.opensdf
+*.sdf
+*.user
+*.userprefs
+
+# Mac
+.DS_Store
+
+# Crash reports
+*.dmp
+*.pid
+
+# Unreal autosaves
+*_BuiltData.uasset
+Saved/
+
+# Optional: если будешь использовать LFS
+# *.uasset
+# *.umap
